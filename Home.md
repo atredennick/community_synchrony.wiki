@@ -5,7 +5,7 @@ Testing IBM runs with environmental stochasticity to see how large of a landscap
 
 | Site | Landscape size needed for coexistence |
 | ---- | ------------------------------------- |
-| Arizona | TBD (large!) |
+| Arizona | maybe 10x10 meters |
 | Idaho | 4x4 meters (w.out ARTR) |
 | Kansas | 6x6 meters |
 | Montana | 2x2 meters (w.out BOGR, for now, see [#15](../issues/15)) |
